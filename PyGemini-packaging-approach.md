@@ -12,11 +12,7 @@ which is a
 invoked from 
 [pyproject.toml](https://www.python.org/dev/peps/pep-0518/) 
 or setup.py upon user `python -m pip install`.
-An essential aspect of PyGemini is the ability to install a complex, diverse open-source software stack spanning the C, Fortran and Python languages without further user intervention, assuming the user has:
-
-1. Python &ge; 3.7
-2. Fortran 2018 compiler and associated C compiler (e.g. GCC &ge; 7, [Intel oneAPI](https://software.intel.com/content/www/us/en/develop/documentation/get-started-with-intel-oneapi-hpc-linux/top.html))
-3. Git &ge; 2.0
+An essential aspect of Gemini3D is the ability to install a complex, diverse open-source software stack spanning the C, Fortran and Python languages with [minimum prerequisites](https://github.com/gemini3d/GEMINI-docs/wiki/minimum-requirements).
 
 The other necessary libraries and packages will automatically download, compile and install upon first `python -m pygemini.gemini_run` command.
 We call this "build on run" as it allows the user to reconfigure the compiled software as needed for particular simulation runs.
